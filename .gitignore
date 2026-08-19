@@ -1,0 +1,24 @@
+# Local Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Output Data Directories (Keeps clinical frames out of Git)
+extracted_frames/
+
+# Raw Clinical Files (Matches common DICOM exports without extensions)
+*.dcm
+*.DCM
+DICOMDIR
+[0-9][0-9][0-9][0-9][0-9][0-9]*
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
